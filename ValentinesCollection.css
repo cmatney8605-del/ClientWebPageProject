@@ -1,0 +1,145 @@
+/*Valentine's Collection Page*/
+
+header > h1 {
+    font-family: "Rye", serif;
+    font-size: 6rem;
+    font-weight:400;
+    font-style: normal;
+    text-align: center;
+}
+
+hr {
+    background-image: url(IMG_wood.jpg);
+    background-repeat: x;
+    background-size: contain;
+    width: 1050px;
+    height: 20px;
+    opacity: 0.7;  
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-top: -65px;
+}
+
+body {
+    background-image: url(IMAGE_forBackground.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+#date-display {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+#date-display {
+    font-family: "Rye", serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 0.8rem;
+}
+
+.comingSoon  {
+    font-family: "Rye", serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 0.8rem;
+    text-align: center;
+    margin-Top: 20px;
+}
+
+.seasonalTabs {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+}
+
+.seasonalTabs {
+    font-family: "Rye", serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 0.8rem;
+}
+
+.mainContainer {
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+
+.comingSoonFiller {
+    font-family: "Rye", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+    margin-top: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.homePage {
+    margin-top: 30px;
+}
+
+.homePage {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.vcHButton {
+    font-size: 20px;
+}
+
+.vcHButton:hover {
+    cursor: pointer;
+    background: linear-gradient(to bottom right, gold, brown);
+    background-clip: text;
+    color: transparent;
+}
+
+
+.vcHButton:hover {
+    cursor: pointer;
+    background: linear-gradient(to bottom right,red, pink);
+    background-clip: text;
+    color: transparent;
+}
+
+footer {
+    font-family: "Rye", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1rem;
+    text-align: center;
+    margin-top: 50px;
+}
+
+@media screen and (max-width: 768px) {
+    .sectionOne, .sectionTwo, .sectionThree {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .seasonalTabs {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 10px;
+    }
+    
+    header h1{
+        font-size: 4rem;
+        padding-bottom: 10px;
+    }
+
+    hr {
+        width: 90%;
+    }
+}

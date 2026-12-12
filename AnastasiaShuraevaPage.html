@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>AnastasiaPainting</title>
+        <link rel="stylesheet" href="ClientSite.css">  <!--To the Master CSS-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Alkatra:wght@400..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Rye&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div class="mainContainer">
+            <header>
+                <h1>Client Name</h1>
+                <hr>
+            </header>
+            <div class="AnastasiaPaintingImg">
+                <img src="pexels-anastasia-shuraeva-4406728.jpg" alt="Original cat portrait painting featuring a colorful feline face with striking golden
+                   eyes and expressive brushwork in vibrant shades of blue, yellow, orange, and black.">
+                <div id="date-display">Date: </div>
+            </div>
+            <section class="AnastasiaPaintingHeader">
+                <h2>About This Painting</h2>
+                <div>
+                    <p class="AnastasiaPainting">
+                       Capture the charm, curiosity, and unique personality of one of the world's most beloved animals with this stunning original cat portrait painting.
+                        Featuring striking golden eyes that immediately draw attention,
+                        this vibrant artwork is brought to life with bold brushstrokes and a rich blend of blues, golds, oranges, and deep shadows.
+                        The expressive design creates a powerful focal point that adds warmth, character, and artistic flair to any room.
+                        Perfect for cat lovers, art collectors, or anyone looking for a unique statement piece, this one-of-a-kind painting brings energy and creativity to
+                        your home, office, or gallery wall. Whether displayed as a centerpiece or given as a thoughtful gift,
+                        this captivating feline portrait is sure to be admired and cherished for years to come.
+                    </p>
+                </div>
+            </section>
+            <footer>&copy; 2026 Client Name</footer>
+            <script>
+                document.getElementById("date-display").innerHTML = "Date: " + new Date().toLocaleDateString();
+                 console.log("Current date displayed: " + new Date().toLocaleDateString());
+            </script>
+        </div>
+    </body>
+</html>

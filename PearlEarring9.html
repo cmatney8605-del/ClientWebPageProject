@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+            @media screen and (max-width: 768px) {
+                .PearlEarringsImg img {
+                    width: 100% !important;
+                    height: auto;
+                }
+            }
+        </style>
+        <title>Pearl Earrings</title>
+        <link rel="stylesheet" href="ClientShop.css">  <!--To the Master CSS-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Alkatra:wght@400..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Rye&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div class="mainContainer">
+            <header>
+                <h1>Client Name</h1>
+                <hr>
+            </header>
+            <div class="PearlEarringsImg">
+                <img src="PearlEarring9.jpg" alt="Pearl earrings.">
+                <div id="date-display">Date: </div>
+            </div>
+            <section class="PearlEarringsHeader">
+                <h2>About These Earrings</h2>
+                <div>
+                    <p class="PearlEarringsDescription">
+                        These earrings are made of a high-quality pearl,
+                         perfect for any
+                         occasion. The craftsmanship is exceptional,
+                         ensuring durability and style.
+                    </p>
+                </div>
+                <div class="pHButton">
+                    <a href="index.html">Back to Shop</a>
+                </div>
+            </section>
+            <footer>&copy; 2026 Client Name</footer>
+            <script>
+                document.getElementById("date-display").innerHTML = "Date: " + new Date().toLocaleDateString();
+                 console.log("Current date displayed: " + new Date().toLocaleDateString());
+            </script>
+        </div>
+    </body>
+</html>

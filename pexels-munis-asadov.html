@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>MunPainting</title>
+        <link rel="stylesheet" href="ClientSite.css">  <!--To the Master CSS-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Alkatra:wght@400..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Rye&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div class="mainContainer">
+            <header>
+                <h1>Client Name</h1>
+                <hr>
+            </header>
+            <div class="MunPaintingImg">
+                <img src="pexels-munis-asadov-414047487-20895757.jpg" alt="A vibrant abstract painting featuring bold brushstrokes in shades of blue, orange, and yellow, creating a dynamic and energetic composition.">
+                <div id="date-display">Date: </div>
+            </div>
+            <section class="MunPaintingHeader">
+                <h2>About This Painting</h2>
+                <div>
+                    <p class="MunPainting">
+                        Add a touch of elegance and intrigue to your space with this stunning original portrait painting.
+                         Bathed in warm shades of gold, amber, and deep crimson, this captivating artwork draws the viewer into a world of beauty,
+                         mystery, and imagination. The soft, expressive features and rich,
+                         blended colors create an emotional depth that makes this piece a true conversation starter.
+                         Perfect for a living room, bedroom, office, or art collection, this handcrafted painting brings warmth,
+                         sophistication, and timeless artistic charm to any setting. A one-of-a-kind creation, this artwork is
+                         ready to inspire and be cherished for years to come.
+                    </p>
+                </div>
+            </section>
+            <footer>&copy; 2026 Client Name</footer>
+            <script>
+                document.getElementById("date-display").innerHTML = "Date: " + new Date().toLocaleDateString();
+                 console.log("Current date displayed: " + new Date().toLocaleDateString());
+            </script>
+        </div>
+    </body>
+</html>

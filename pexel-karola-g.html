@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>KarolPainting</title>
+        <link rel="stylesheet" href="ClientSite.css">  <!--To the Master CSS-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Alkatra:wght@400..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Rye&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div class="mainContainer">
+            <header>
+                <h1>Client Name</h1>
+                <hr>
+            </header>
+            <div class="KarolPaintingImg">
+                <img src="pexels-karola-g-7283176.jpg" alt="Colorful abstract fish painting featuring a blue fish and a pink fish on a bright yellow background.">
+                <div id="date-display">Date: </div>
+            </div>
+            <section class="KarolPaintingHeader">
+                <h2>About This Painting</h2>
+                <div>
+                    <p class="KarolPainting">
+                        This colorful and whimsical original painting is filled with creativity, charm, and personality.
+                         Featuring two playful fish brought to life with soft hues of blue, pink, and yellow, this handcrafted artwork adds a cheerful touch to any room.
+                         The bright colors and unique design create a fun, eye-catching piece that will delight art lovers of all ages. Perfect for a child's room, beach house,
+                         nursery, office, or any space that could use a splash of imagination and color. As a one-of-a-kind handmade painting, this artwork offers a special
+                         charm that cannot be found in mass-produced decor, making it a wonderful gift or addition to your personal collection.
+                    </p>
+                </div>
+            </section>
+            <footer>&copy; 2026 Client Name</footer>
+            <script>
+                document.getElementById("date-display").innerHTML = "Date: " + new Date().toLocaleDateString();
+                 console.log("Current date displayed: " + new Date().toLocaleDateString());
+            </script>
+        </div>
+    </body>
+</html>

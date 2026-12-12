@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>AnastasiaPainting</title>
+        <link rel="stylesheet" href="ClientSite.css">  <!--To the Master CSS-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Alkatra:wght@400..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Rye&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div class="mainContainer">
+            <header>
+                <h1>Client Name</h1>
+                <hr>
+            </header>
+            <div class="AnastasiaPaintingImg">
+                <img src="pexels-anastasia-shuraeva-4406728.jpg" alt="Colorful cat portrait painting featuring bright yellow eyes and expressive brushstrokes on canvas.">
+                <div id="date-display">Date: </div>
+            </div>
+            <section class="AnastasiaPaintingHeader">
+                <h2>About This Painting</h2>
+                <div>
+                    <p class="AnastasiaPainting">
+                       This eye-catching original cat portrait is a must-have for cat lovers and art collectors alike.
+                        Featuring striking golden eyes that seem to follow you across the room, this handcrafted painting is bursting with personality,
+                        color, and charm. The bold brushstrokes and vibrant palette create a captivating focal point that brings warmth and artistic flair to any space.
+                        Whether displayed in a living room, bedroom, office, or gallery wall, this unique piece is sure to spark conversation and admiration.
+                        More than just wall décor, this one-of-a-kind painting celebrates the beauty, mystery,
+                        and spirit of our feline companions, making it a perfect gift or treasured addition to your art collection. 
+                    </p>
+                </div>
+            </section>
+            <footer>&copy; 2026 Client Name</footer>
+            <script>
+                document.getElementById("date-display").innerHTML = "Date: " + new Date().toLocaleDateString();
+                 console.log("Current date displayed: " + new Date().toLocaleDateString());
+            </script>
+        </div>
+    </body>
+</html>

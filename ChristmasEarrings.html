@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+            @media screen and (max-width: 768px) {
+                .ChristmasEarrings1Img img {
+                    width: 100% !important;
+                    height: auto;
+                }
+            }
+        </style>
+        <title>ChristmasMittenEarings1</title>
+        <link rel="stylesheet" href="ClientShop.css">  <!--To the Master CSS-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Alkatra:wght@400..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Rye&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div class="mainContainer">
+            <header>
+                <h1>Client Name</h1>
+                <hr>
+            </header>
+            <div class="ChristmasEarrings1Img">
+                <img src="ChristmasEarrings1.jpg" alt="Red and white Christmas mitten dangle earrings.">
+                <div id="date-display">Date: </div>
+            </div>
+            <section class="ChristmasEarrings1Header">
+                <h2>About These Earrings</h2>
+                <div>
+                    <p class="ChristmasEarrings1">
+                        Festive & Fun Add a touch of holiday cheer to your look with these adorable red and white Christmas mitten earrings!
+                         Handcrafted with festive details and cozy winter charm,
+                         these playful earrings are perfect for Christmas parties, holiday gatherings, or simply showing off your love for the season.
+                         Lightweight and eye-catching, they're a delightful accessory that brings warmth, joy, and a little Christmas magic wherever you go.
+                    </p>
+                </div>
+                <div class="ceHButton">
+                    <a href="index.html">Back to Shop</a>
+                </div>
+            </section>
+            <footer>&copy; 2026 Client Name</footer>
+            <script>
+                document.getElementById("date-display").innerHTML = "Date: " + new Date().toLocaleDateString();
+                 console.log("Current date displayed: " + new Date().toLocaleDateString());
+            </script>
+        </div>
+    </body>
+</html>

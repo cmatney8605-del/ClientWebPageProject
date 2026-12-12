@@ -1,0 +1,834 @@
+@import "NewYearsCollection.css";
+@import "ValentinesCollection.css";
+@import "SaintPatricksCollection.css";
+@import "EasterCollection.css";
+@import "HalloweenCollection.css";
+@import "ThanksGivingCollection.css";
+@import "ChristmasCollection.css";
+
+header > h1 {
+    font-family: "Rye", serif;
+    font-size: 6rem;
+    font-weight:400;
+    font-style: normal;
+    text-align: center;
+}
+
+hr {
+    background-image: url(IMG_wood.jpg);
+    background-repeat: x;
+    background-size: contain;
+    width: 1050px;
+    height: 20px;
+    opacity: 0.7;  
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-top: -65px;
+}
+
+body {
+    background-image: url(IMAGE_forBackground.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#date-display {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+#date-display {
+    font-family: "Rye", serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 0.8rem;
+}
+
+.comingSoon  {
+    font-family: "Rye", serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 0.8rem;
+    text-align: center;
+    margin-Top: 20px;
+}
+
+.seasonalTabs {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+}
+
+.seasonalTabs {
+    font-family: "Rye", serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 0.8rem;
+}
+
+.mainContainer {
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+.sectionOne {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin: 30px;
+    gap: 30px;
+}
+
+.sectionOne > a > img {
+    margin-top: 50px;
+    width: 240px;
+    height: 240px;
+    object-fit: cover;
+    box-sizing: border-box;
+    border: 5px solid rgb(166, 118,72);
+}
+
+.sectionOne > a > img:hover {
+    cursor: pointer;
+    transition: 0.3s cubic-bezier(1, 0, 0, 1);
+    transform: scale(1.1);
+    box-shadow: 0px 10px 20px rgba(0, 0, 2);
+}
+
+.sectionTwo {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin: 30px;
+    gap: 30px;
+}
+
+.sectionTwo > a > img {
+    margin-top: 50px;
+    width: 240px;
+    height: 240px;
+    object-fit: cover;
+    box-sizing: border-box;
+    border: 5px solid rgb(166, 118,72);
+}
+
+.sectionTwo > a > img:hover {
+    cursor: pointer;
+    transition: 0.3s cubic-bezier(1, 0, 0, 1);
+    transform: scale(1.1);
+    box-shadow: 0px 10px 20px rgba(0, 0, 2);
+}
+
+.sectionThree {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin: 30px;
+    gap: 30px;
+}
+
+.sectionThree > a > img {
+    margin-top: 50px;
+    width: 240px;
+    height: 240px;
+    object-fit: cover;
+    box-sizing: border-box;
+    border: 5px solid rgb(166, 118,72);
+}
+
+.sectionThree > a > img:hover {
+    cursor: pointer;
+    transition: 0.3s cubic-bezier(1, 0, 0, 1);
+    transform: scale(1.1);
+    box-shadow: 0px 10px 20px rgba(0, 0, 2);
+}
+
+footer {
+    font-family: "Rye", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1rem;
+    text-align: center;
+    margin-top: 50px;
+}
+
+/*Christmas1 Earrings Page*/
+
+.ChristmasEarrings1Img {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.ChristmasEarrings1Img > img {
+    width: 400px;
+    height:  400px;
+    margin-top: 50px;
+    border: 5px solid rgb(166, 118, 72);
+}
+
+.ChristmasEarrings1Header {
+    text-align: center;
+}
+
+.ChristmasEarrings1Header > h2 {
+    font-family: "Rye", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+    margin-top: 100px;
+}
+
+.ChristmasEarrings1 {
+    font-family: "Lora", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.5rem;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    text-align: left;
+}
+
+
+.homePage {
+    margin-top: 30px;
+}
+
+.ceHButton {
+    font-size: 20px;
+}
+
+.ceHButton > a:hover {
+    cursor: pointer;
+    background: linear-gradient(to bottom right, green, white, red);
+    background-clip: text;
+    color: transparent;
+}
+
+footer {
+    font-family: "Rye", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1rem;
+    text-align: center;
+    margin-top: 50px;
+}
+
+/*Gold Earrings 2 page*/
+
+.GoldEarrings2Img {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.GoldEarrings2Img > img {
+    width: 400px;
+    height:  400px;
+    margin-top: 50px;
+    border: 5px solid rgb(166, 118, 72);
+}
+
+.GoldEarrings2Header {
+    text-align: center;
+}
+
+.GoldEarrings2Header > h2 {
+    font-family: "Rye", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+    margin-top: 100px;
+}
+
+.GoldEarrings2Description {
+    font-family: "Lora", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.5rem;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    text-align: left;
+}
+
+.homePage {
+    margin-top: 30px;
+}
+
+.geHButton {
+    font-size: 20px;
+}
+
+.geHButton > a:hover {
+    cursor: pointer;
+    background: linear-gradient(to bottom right, gold);
+    background-clip: text;
+    color: transparent;
+}
+
+/*Gold With Gems Earrings page*/
+
+.GoldWithGemEarringsImg {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.GoldWithGemEarringsImg > img {
+    width: 400px;
+    height:  400px;
+    margin-top: 50px;
+    border: 5px solid rgb(166, 118, 72);
+}
+
+.GoldWithGemEarringsHeader {
+    text-align: center;
+}
+
+.GoldWithGemEarringsHeader > h2 {
+    font-family: "Rye", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+    margin-top: 100px;
+}
+
+.GoldWithGemEarringsDescription {
+    font-family: "Lora", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.5rem;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    text-align: left;
+}
+
+.homePage {
+    margin-top: 30px;
+}
+    
+.ggHButton {
+    font-size: 20px;
+}
+
+.ggHButton > a:hover {
+    cursor: pointer;
+    background: linear-gradient(to bottom right, yellow, silver, purple, gold, pink);
+    background-clip: text;
+    color: transparent;
+}
+
+/*Diamond Flower Earrings page*/
+
+.DiamondFlowerEarringsImg {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.DiamondFlowerEarringsImg > img {
+    width: 400px;
+    height:  400px;
+    margin-top: 50px;
+    border: 5px solid rgb(166, 118, 72);
+}
+
+.DiamondFlowerEarringsHeader {
+    text-align: center;
+}
+
+.DiamondFlowerEarringsHeader > h2 {
+    font-family: "Rye", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+    margin-top: 100px;
+}
+
+.DiamondFlowerEarringsDescription {
+    font-family: "Lora", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.5rem;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    text-align: left;
+}
+
+.homePage {
+    margin-top: 30px;
+}
+
+.dfHButton {
+    font-size: 20px;
+}
+
+.dfHButton > a:hover {
+    cursor: pointer;
+    background: linear-gradient(to bottom right, silver, white, silver);
+    background-clip: text;
+    color: transparent;
+}
+
+/*Gold Hoop Earrings*/
+
+.GoldHoopEarringsImg {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.GoldHoopEarringsImg > img {
+    width: 400px;
+    height:  400px;
+    margin-top: 50px;
+    border: 5px solid rgb(166, 118, 72);
+}
+
+.GoldHoopEarringsHeader {
+    text-align: center;
+}
+
+.GoldHoopEarringsHeader > h2 {
+    font-family: "Rye", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+    margin-top: 100px;
+}
+
+.GoldHoopEarringsDescription {
+    font-family: "Lora", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.5rem;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    text-align: left;
+}
+
+.homePage {
+    margin-top: 30px;
+}
+
+.ghHButton {
+    font-size: 20px;
+}
+
+.ghHButton > a:hover {
+    cursor: pointer;
+    background: linear-gradient(to bottom right, gold);
+    background-clip: text;
+    color: transparent;
+}
+
+/*Christmas Flower Earrings*/
+
+.ChristmasFlowerEarringsImg {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.ChristmasFlowerEarringsImg > img {
+    width: 400px;
+    height:  400px;
+    margin-top: 50px;
+    border: 5px solid rgb(166, 118, 72);
+}
+
+.ChristmasFlowerEarringsHeader {
+    text-align: center;
+}
+
+.ChristmasFlowerEarringsHeader > h2 {
+    font-family: "Rye", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+    margin-top: 100px;
+}
+
+.ChristmasFlowerEarringsDescription {
+    font-family: "Lora", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.5rem;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    text-align: left;
+}
+
+.homePage {
+    margin-top: 30px;
+}
+
+.cfHButton {
+    font-size: 20px;
+}
+
+.cfHButton > a:hover {
+    cursor: pointer;
+    background: linear-gradient(to bottom right, green, gold, red);
+    background-clip: text;
+    color: transparent;
+}
+
+/*Smile Face Earrings*/
+
+.SmileFaceEarringsImg {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.SmileFaceEarringsImg > img {
+    width: 400px;
+    height:  400px;
+    margin-top: 50px;
+    border: 5px solid rgb(166, 118, 72);
+}
+
+.SmileFaceEarringsHeader {
+    text-align: center;
+}
+
+.SmileFaceEarringsHeader > h2 {
+    font-family: "Rye", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+    margin-top: 100px;
+}
+
+.SmileFaceEarringsDescription {
+    font-family: "Lora", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.5rem;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    text-align: left;
+}
+
+.homePage {
+    margin-top: 30px;
+}
+
+.sfHButton {
+    font-size: 20px;
+}
+
+.sfHButton > a:hover {
+    cursor: pointer;
+    background: linear-gradient(to bottom right, yellow, white, black);
+    background-clip: text;
+    color: transparent;
+}
+
+/*Cactus Earrings*/
+
+.CactusEarringsImg {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.CactusEarringsImg > img {
+    width: 400px;
+    height:  400px;
+    margin-top: 50px;
+    border: 5px solid rgb(166, 118, 72);
+}
+
+.CactusEarringsHeader {
+    text-align: center;
+}
+
+.CactusEarringsHeader > h2 {
+    font-family: "Rye", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+    margin-top: 100px;
+}
+
+.CactusEarringsDescription {
+    font-family: "Lora", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.5rem;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    text-align: left;
+}
+
+.homePage {
+    margin-top: 30px;
+}
+
+.cHButton {
+    font-size: 20px;
+}
+
+.cHButton > a:hover {
+    cursor: pointer;
+    background: linear-gradient(to bottom right, green, pink, yellow);
+    background-clip: text;
+    color: transparent;
+}
+
+/*Pearl Earrings*/
+
+.PearlEarringsImg {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.PearlEarringsImg > img {
+    width: 400px;
+    height:  400px;
+    margin-top: 50px;
+    border: 5px solid rgb(166, 118, 72);
+}
+
+.PearlEarringsHeader {
+    text-align: center;
+}
+
+.PearlEarringsHeader > h2 {
+    font-family: "Rye", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+    margin-top: 100px;
+}
+
+.PearlEarringsDescription {
+    font-family: "Lora", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.5rem;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    text-align: left;
+}
+
+.homePage {
+    margin-top: 30px;
+}
+
+.pHButton {
+    font-size: 20px;
+}
+    
+.pHButton > a:hover {
+    cursor: pointer;
+    background: linear-gradient(to bottom right, silver, white);
+    background-clip: text;
+    color: transparent;
+}
+
+/*Diamond Round with Pearl Earrings*/
+
+.DiamondRoundWithPearlEarringsImg {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.DiamondRoundWithPearlEarringsImg > img {
+    width: 400px;
+    height: 400px;
+    margin-top: 50px;
+    border: 5px solid rgb(166, 118, 72);
+}
+
+.DiamondRoundWithPearlEarringsHeader {
+    text-align: center;
+}
+
+.DiamondRoundWithPearlEarringsHeader > h2 {
+    font-family: "Rye", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+    margin-top: 100px;
+}
+
+.DiamondRoundWithPearlEarringsDescription {
+    font-family: "Lora", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.5rem;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    text-align: left;
+}
+
+.homePage {
+    margin-top: 30px;
+}
+
+.dHButton {
+    font-size: 20px;
+}
+
+.dHButton > a:hover {
+    cursor: pointer;
+    background: linear-gradient(to bottom right, silver, white, pink);
+    background-clip: text;
+    color: transparent;
+}
+
+/*Gold Box Earrings*/
+
+.GoldBoxEarringsImg {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.GoldBoxEarringsImg > img {
+    width: 400px;
+    height:  400px;
+    margin-top: 50px;
+    border: 5px solid rgb(166, 118, 72);
+}
+
+.GoldBoxEarringsHeader {
+    text-align: center;
+}
+
+.GoldBoxEarringsHeader > h2 {
+    font-family: "Rye", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+    margin-top: 100px;
+}
+
+.GoldBoxEarringsDescription {
+    font-family: "Lora", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.5rem;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    text-align: left;
+}
+
+.homePage {
+    margin-top: 30px;
+}
+
+.gbHButton {
+    font-size: 20px;
+}
+
+.gbHButton > a:hover {
+    cursor: pointer;
+    background: linear-gradient(to bottom right, gold);
+    background-clip: text;
+    color: transparent;
+}
+
+/*Gold Flat Earrings*/
+
+.GoldFlatEarringsImg {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.GoldFlatEarringsImg > img {
+    width: 400px;
+    height:  400px;
+    margin-top: 50px;
+    border: 5px solid rgb(166, 118, 72);
+}
+
+.GoldFlatEarringsHeader {
+    text-align: center;
+}
+
+.GoldFlatEarringsHeader > h2 {
+    font-family: "Rye", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+    margin-top: 100px;
+}
+
+.GoldFlatEarringsDescription {
+    font-family: "Lora", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.5rem;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    text-align: left;
+}
+
+.homePage {
+    margin-top: 30px;
+}
+
+.gfHButton {
+    font-size: 20px;
+}
+
+.gfHButton > a:hover {
+    cursor: pointer;
+    background: linear-gradient(to bottom right, gold);
+    background-clip: text;
+    color: transparent;
+}
+
+@media screen and (max-width: 768px) {
+    .sectionOne, .sectionTwo, .sectionThree {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .seasonalTabs {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 10px;
+    }
+    
+    hr {
+        width: 90%;
+    }
+}

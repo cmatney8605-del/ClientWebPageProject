@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>GulEarrings</title>
+        <link rel="stylesheet" href="ClientSite.css">  <!--To the Master CSS-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Alkatra:wght@400..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Rye&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div class="mainContainer">
+            <header>
+                <h1>Client Name</h1>
+                <hr>
+            </header>
+            <div class="GulEarringImg">
+                <img src="pexels-gulsahaydgn-17243103.jpg" alt="Handcrafted butterfly drop earrings featuring a
+                     delicate butterfly charm suspended from a silver-tone hoop, offering a whimsical and elegant look.">
+                <div id="date-display">Date: </div>
+            </div>
+            <section class="GulEarringsHeader">
+                <h2>About These Earrings</h2>
+                <div>
+                    <p class="GulEarrings">
+                       Add a touch of elegance and charm to your jewelry collection with these beautiful handcrafted butterfly earrings.
+                        Featuring delicate butterfly charms suspended from sleek silver-tone hoops,
+                        these earrings capture the grace and beauty of nature in a timeless design. Lightweight and comfortable to wear,
+                        they are perfect for everyday outfits while adding just the right amount of sparkle for special occasions.
+                        Whether you're treating yourself or searching for a thoughtful gift,
+                        these enchanting butterfly earrings are sure to become a treasured favorite.
+                        Their feminine design and versatile style make them a wonderful accessory for any season. 
+                    </p>
+                </div>
+            </section>
+            <footer>&copy; 2026 Client Name</footer>
+            <script>
+                document.getElementById("date-display").innerHTML = "Date: " + new Date().toLocaleDateString();
+                 console.log("Current date displayed: " + new Date().toLocaleDateString());
+            </script>
+        </div>
+    </body>
+</html>

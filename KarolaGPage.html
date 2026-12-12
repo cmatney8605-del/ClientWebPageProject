@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>PaintingOfFace</title>
+        <link rel="stylesheet" href="ClientSite.css">  <!--To the Master CSS-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Alkatra:wght@400..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Rye&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div class="mainContainer">
+            <header>
+                <h1>Client Name</h1>
+                <hr>
+            </header>
+            <div class="KarolPaintingImg">
+                <img src="pexels-karola-g-7283176.jpg" alt="Original abstract artwork depicting two stylized faces gently intertwined,
+                     painted in vibrant shades of blue, pink, and red with expressive brushstrokes.">
+                <div id="date-display">Date: </div>
+            </div>
+            <section class="KarolPaintingHeader">
+                <h2>About This Painting</h2>
+                <div>
+                    <p class="KarolPainting ">
+                       Add a burst of color and creativity to your home with this striking original abstract painting.
+                        Featuring two intertwined faces brought to life through vibrant shades of blue, pink, red, and warm yellow,
+                        this artwork celebrates connection, imagination, and self-expression.
+                        The bold color palette and fluid brushstrokes create a captivating visual statement that draws the eye and sparks conversation.
+                        Perfect for modern interiors, art studios, offices, or gallery walls, this one-of-a-kind piece brings energy, personality,
+                        and artistic charm to any space. Whether you're an art collector or simply looking for a unique statement piece,
+                        this painting is sure to become a cherished focal point in your decor.
+                    </p>
+                </div>
+            </section>
+            <footer>&copy; 2026 Client Name</footer>
+            <script>
+                document.getElementById("date-display").innerHTML = "Date: " + new Date().toLocaleDateString();
+                 console.log("Current date displayed: " + new Date().toLocaleDateString());
+            </script>
+        </div>
+    </body>
+</html>

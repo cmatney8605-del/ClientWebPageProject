@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>MdEarrings</title>
+        <link rel="stylesheet" href="ClientSite.css">  <!--To the Master CSS-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Alkatra:wght@400..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Rye&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div class="mainContainer">
+            <header>
+                <h1>Client Name</h1>
+                <hr>
+            </header>
+            <div class="mdEarringsImg">
+                <img src="pexels-md-abdul-high-sharif-sujon-2156194629-35313387.jpg" alt="Handcrafted jade earrings with elegant gold accents and gold-tone ear hooks.">
+                <div id="date-display">Date: </div>
+            </div>
+            <section class="mdEarringsHeader">
+                <h2>About These Earrings</h2>
+                <div>
+                    <p class="mdEarrings">
+                       Enhance your jewelry collection with these stunning handcrafted jade earrings,
+                        beautifully accented with elegant gold details and finished with gold-tone ear hooks.
+                        The rich, natural beauty of the jade stone creates a timeless look that pairs effortlessly with both casual and formal outfits.
+                        Lightweight and comfortable to wear, these earrings offer a perfect blend of sophistication and everyday elegance.
+                        Whether you're treating yourself or searching for a thoughtful gift, these unique jade earrings are a beautiful way to add a touch of luxury and
+                        natural beauty to any style.  
+                    </p>
+                </div>
+            </section>
+            <footer>&copy; 2026 Client Name</footer>
+            <script>
+                document.getElementById("date-display").innerHTML = "Date: " + new Date().toLocaleDateString();
+                 console.log("Current date displayed: " + new Date().toLocaleDateString());
+            </script>
+        </div>
+    </body>
+</html>
